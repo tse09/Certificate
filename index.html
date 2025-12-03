@@ -1,0 +1,1051 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume / Certifications</title>
+
+    <!-- Google Font & Font Awesome -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --primary-dark: #0f172a;
+            --bg-gradient: radial-gradient(circle at top left, #e0f2fe, #f9fafb 40%, #eef2ff 80%);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            background: linear-gradient(135deg, #0f172a, #020617);
+            color: #0f172a;
+            min-height: 100vh;
+            padding: 32px 16px;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+        }
+
+        .section {
+            width: 100%;
+            max-width: 1200px;
+        }
+
+        .container {
+            width: 100%;
+            margin: 0 auto;
+        }
+
+        /* Section header */
+        .section-title {
+            text-align: center;
+            margin-bottom: 24px;
+            color: #e5e7eb;
+        }
+
+        .section-title p {
+            font-size: 0.9rem;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: #9ca3af;
+            margin-bottom: 6px;
+        }
+
+        .section-title h2 {
+            font-size: 2rem;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 22px;
+            border-radius: 999px;
+            background: rgba(15, 23, 42, 0.7);
+            box-shadow: 0 18px 45px rgba(15, 23, 42, 0.7);
+            backdrop-filter: blur(14px);
+            color: #f9fafb;
+        }
+
+        .section-title h2 i {
+            color: #facc15;
+        }
+
+        /* Big glass card wrapper */
+        .certificate-hub {
+            margin-top: 32px;
+            background: var(--bg-gradient);
+            border-radius: 32px;
+            padding: 32px;
+            border: 1px solid rgba(148, 163, 184, 0.35);
+            box-shadow:
+                0 24px 60px rgba(15, 23, 42, 0.65),
+                0 0 0 1px rgba(148, 163, 184, 0.2) inset;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .certificate-hub::before,
+        .certificate-hub::after {
+            content: "";
+            position: absolute;
+            border-radius: 999px;
+            background: radial-gradient(circle, rgba(59, 130, 246, 0.25), transparent 60%);
+            filter: blur(2px);
+            z-index: -1;
+            animation: floatBlob 16s ease-in-out infinite alternate;
+        }
+
+        .certificate-hub::before {
+            width: 260px;
+            height: 260px;
+            top: -80px;
+            right: -40px;
+        }
+
+        .certificate-hub::after {
+            width: 220px;
+            height: 220px;
+            bottom: -70px;
+            left: -60px;
+            animation-delay: -6s;
+        }
+
+        @keyframes floatBlob {
+            0% {
+                transform: translate3d(0, 0, 0) scale(1);
+            }
+            100% {
+                transform: translate3d(18px, -16px, 0) scale(1.07);
+            }
+        }
+
+        .certificate-hub__intro {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 18px;
+            margin-bottom: 28px;
+        }
+
+        .certificate-hub__intro h3 {
+            margin: 6px 0;
+            font-size: 1.35rem;
+            color: var(--primary-dark);
+        }
+
+        .certificate-hub__intro p {
+            margin: 0;
+            color: #4b5563;
+            max-width: 560px;
+        }
+
+        .certificate-hub__summary {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 6px;
+            font-weight: 600;
+            color: var(--primary-dark);
+        }
+
+        .verify-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            border-radius: 999px;
+            padding: 7px 16px;
+            background: rgba(59, 130, 246, 0.1);
+            color: var(--primary-color);
+            font-size: 0.9rem;
+            box-shadow: 0 10px 28px rgba(37, 99, 235, 0.28);
+            position: relative;
+            overflow: hidden;
+            isolation: isolate;
+            animation: pillPulse 2.6s ease-in-out infinite;
+        }
+
+        .verify-pill::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+            transform: translateX(-120%);
+            animation: pillShine 3.8s ease-in-out infinite;
+            opacity: 0.8;
+        }
+
+        @keyframes pillPulse {
+            0%, 100% {
+                transform: translateY(0) scale(1);
+                box-shadow: 0 10px 28px rgba(37, 99, 235, 0.28);
+            }
+            50% {
+                transform: translateY(-3px) scale(1.02);
+                box-shadow: 0 16px 40px rgba(37, 99, 235, 0.38);
+            }
+        }
+
+        @keyframes pillShine {
+            0% {
+                transform: translateX(-130%);
+            }
+            60% {
+                transform: translateX(130%);
+            }
+            100% {
+                transform: translateX(130%);
+            }
+        }
+
+        .verify-pill i {
+            background: radial-gradient(circle at 30% 30%, #ffffff, #60a5fa);
+            color: #0f172a;
+            width: 24px;
+            height: 24px;
+            border-radius: 999px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.9rem;
+        }
+
+        .certificate-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 18px;
+        }
+
+        .certificate-card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 18px;
+            padding: 18px;
+            border: 1px solid #e2e8f0;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            min-height: 170px;
+            position: relative;
+            overflow: hidden;
+            transform-origin: center bottom;
+
+            /* entrance animation base state */
+            opacity: 0;
+            transform: translateY(20px) scale(0.99);
+            animation: cardFadeUp 0.65s ease forwards;
+        }
+
+        /* staggered entrance */
+        .certificate-card:nth-child(1) { animation-delay: 0.05s; }
+        .certificate-card:nth-child(2) { animation-delay: 0.10s; }
+        .certificate-card:nth-child(3) { animation-delay: 0.15s; }
+        .certificate-card:nth-child(4) { animation-delay: 0.20s; }
+        .certificate-card:nth-child(5) { animation-delay: 0.25s; }
+        .certificate-card:nth-child(6) { animation-delay: 0.30s; }
+        .certificate-card:nth-child(7) { animation-delay: 0.35s; }
+        .certificate-card:nth-child(8) { animation-delay: 0.40s; }
+        .certificate-card:nth-child(9) { animation-delay: 0.45s; }
+        .certificate-card:nth-child(10) { animation-delay: 0.50s; }
+
+        @keyframes cardFadeUp {
+            0% {
+                opacity: 0;
+                transform: translateY(28px) scale(0.97);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        .certificate-card::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background:
+                radial-gradient(circle at 0 0, rgba(59, 130, 246, 0.12), transparent 55%),
+                radial-gradient(circle at 100% 100%, rgba(56, 189, 248, 0.12), transparent 55%);
+            opacity: 0;
+            transition: opacity 0.25s ease;
+            pointer-events: none;
+        }
+
+        .certificate-card:hover::before {
+            opacity: 1;
+        }
+
+        .certificate-card:hover {
+            transform: translateY(-6px) scale(1.01);
+            border-color: rgba(59, 130, 246, 0.6);
+            box-shadow: 0 18px 40px rgba(15, 23, 42, 0.18);
+            background: #f9fafb;
+        }
+
+        .certificate-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.85rem;
+            color: #475569;
+            gap: 8px;
+        }
+
+        .certificate-meta span:first-child {
+            font-weight: 600;
+        }
+
+        .certificate-card h4 {
+            margin: 4px 0 0;
+            font-size: 1rem;
+            color: #0f172a;
+            line-height: 1.35;
+        }
+
+        .certificate-card a {
+            margin-top: auto;
+            font-weight: 600;
+            color: var(--primary-color);
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 0.9rem;
+            position: relative;
+        }
+
+        .certificate-card a::after {
+            content: '\f14c';
+            font-family: "Font Awesome 5 Free";
+            font-weight: 900;
+            font-size: 0.8rem;
+        }
+
+        .certificate-card a span.link-underline {
+            position: absolute;
+            left: 0;
+            bottom: -2px;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(90deg, #2563eb, #22c55e);
+            transition: width 0.25s ease;
+        }
+
+        .certificate-card a:hover span.link-underline {
+            width: 100%;
+        }
+
+        .certificate-card a:hover {
+            color: #1d4ed8;
+        }
+
+        /* small glow at top of hub */
+        .certificate-hub::marker {
+            content: "";
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 16px 10px;
+            }
+
+            .certificate-hub {
+                padding: 22px;
+                border-radius: 22px;
+            }
+
+            .section-title h2 {
+                font-size: 1.6rem;
+                padding: 8px 18px;
+            }
+
+            .certificate-hub__intro {
+                align-items: flex-start;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Resume / Certifications Section -->
+    <section class="section" id="resume">
+        <div class="container">
+            <div class="section-title">
+                <p>My Qualifications</p>
+                <h2><i class="fas fa-certificate"></i> Certifications</h2>
+            </div>
+
+            <div class="certificate-hub" aria-label="Verified certificates">
+                <div class="certificate-hub__intro">
+                    <div>
+                        <p class="verify-pill">
+                            <i class="fas fa-id-card"></i>
+                            <span>Vansh Jaiswal</span>
+                        </p>
+                        <h3>Verified & Industry‑Recognized Credentials</h3>
+                        <p>
+                            A curated portfolio of global certifications across cloud, analytics, project
+                            management, UX, and enterprise technology ecosystems.
+                        </p>
+                    </div>
+                    <div class="certificate-hub__summary">
+                        <span>40+ multi‑cloud • product • leadership badges</span>
+                        <span style="color:#475569;font-size:0.9rem;">Showcasing continuous learning and real‑world problem solving.</span>
+                    </div>
+                </div>
+
+                <div class="certificate-grid">
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>Google</span>
+                        <span>Aug 2024</span>
+                </div>
+                    <h4>Google IT Support Professional Certificate</h4>
+                    <a href="https://grow.google/certificates/it-support/" target="_blank" rel="noopener">View
+                        certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>Google</span>
+                        <span>May 2024</span>
+                </div>
+                    <h4>Google Data Analytics Professional Certificate</h4>
+                    <a href="https://grow.google/certificates/data-analytics/" target="_blank" rel="noopener">View
+                        certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>Google</span>
+                        <span>Mar 2024</span>
+                </div>
+                    <h4>Google Project Management Professional Certificate</h4>
+                    <a href="https://grow.google/certificates/project-management/" target="_blank"
+                        rel="noopener">View certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>Google</span>
+                        <span>Jan 2024</span>
+                </div>
+                    <h4>Google UX Design Professional Certificate</h4>
+                    <a href="https://grow.google/certificates/ux-design/" target="_blank" rel="noopener">View
+                        certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>Microsoft</span>
+                        <span>Sep 2023</span>
+                </div>
+                    <h4>Microsoft Certified: Azure Fundamentals</h4>
+                    <a href="https://learn.microsoft.com/en-us/certifications/azure-fundamentals/" target="_blank"
+                        rel="noopener">View certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>Microsoft</span>
+                        <span>Nov 2023</span>
+                </div>
+                    <h4>Microsoft Power Platform Fundamentals</h4>
+                    <a href="https://learn.microsoft.com/en-us/certifications/power-platform-fundamentals/"
+                        target="_blank" rel="noopener">View certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>Microsoft</span>
+                        <span>Feb 2024</span>
+                    </div>
+                    <h4>Microsoft Data Analyst Associate (Power BI)</h4>
+                    <a href="https://learn.microsoft.com/en-us/certifications/data-analyst-associate/" target="_blank"
+                        rel="noopener">View certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>AWS</span>
+                        <span>Jul 2023</span>
+                </div>
+                    <h4>AWS Certified Cloud Practitioner</h4>
+                    <a href="https://aws.amazon.com/certification/certified-cloud-practitioner/" target="_blank"
+                        rel="noopener">View certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>AWS</span>
+                        <span>Oct 2023</span>
+                    </div>
+                    <h4>AWS Certified Solutions Architect – Associate</h4>
+                    <a href="https://aws.amazon.com/certification/certified-solutions-architect-associate/"
+                        target="_blank" rel="noopener">View certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>AWS</span>
+                        <span>Dec 2023</span>
+                    </div>
+                    <h4>AWS Certified Developer – Associate</h4>
+                    <a href="https://aws.amazon.com/certification/certified-developer-associate/" target="_blank"
+                        rel="noopener">View certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>AWS</span>
+                        <span>Apr 2024</span>
+                    </div>
+                    <h4>AWS Certified Machine Learning – Specialty</h4>
+                    <a href="https://aws.amazon.com/certification/certified-machine-learning-specialty/"
+                        target="_blank" rel="noopener">View certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>IBM</span>
+                        <span>Jun 2023</span>
+                    </div>
+                    <h4>IBM Professional Certifications</h4>
+                    <a href="https://www.ibm.com/certify" target="_blank" rel="noopener">View certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>Cisco</span>
+                        <span>Aug 2023</span>
+                    </div>
+                    <h4>Cisco CCNA</h4>
+                    <a href="https://www.cisco.com/c/en/us/training-events/training-certifications/certifications/associate/ccna.html"
+                        target="_blank" rel="noopener">View certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>Cisco</span>
+                        <span>Nov 2023</span>
+                    </div>
+                    <h4>Cisco CCNP Enterprise</h4>
+                    <a href="https://www.cisco.com/c/en/us/training-events/training-certifications/certifications/professional/ccnp-enterprise.html"
+                        target="_blank" rel="noopener">View certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>Oracle</span>
+                        <span>May 2023</span>
+                    </div>
+                    <h4>Oracle Certification Hub</h4>
+                    <a href="https://education.oracle.com" target="_blank" rel="noopener">View certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>Salesforce</span>
+                        <span>Jun 2023</span>
+                </div>
+                    <h4>Salesforce Administrator</h4>
+                    <a href="https://trailhead.salesforce.com/credentials/administrator" target="_blank"
+                        rel="noopener">View certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>Salesforce</span>
+                        <span>Sep 2023</span>
+                </div>
+                    <h4>Salesforce Platform Developer I</h4>
+                    <a href="https://trailhead.salesforce.com/credentials/platformdeveloperI" target="_blank"
+                        rel="noopener">View certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>Adobe</span>
+                        <span>Apr 2023</span>
+                </div>
+                    <h4>Adobe Certified Professional</h4>
+                    <a href="https://learning.adobe.com/certification.html" target="_blank" rel="noopener">View
+                        certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>SAP</span>
+                        <span>Jul 2023</span>
+                    </div>
+                    <h4>SAP Certified Associate</h4>
+                    <a href="https://training.sap.com/certification/" target="_blank" rel="noopener">View
+                        certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>Tableau</span>
+                        <span>Oct 2023</span>
+                </div>
+                    <h4>Tableau Desktop Specialist</h4>
+                    <a href="https://www.tableau.com/support/certification" target="_blank" rel="noopener">View
+                        certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>Splunk</span>
+                        <span>Feb 2024</span>
+                </div>
+                    <h4>Splunk Core Certified User</h4>
+                    <a href="https://www.splunk.com/en_us/training/certification.html" target="_blank"
+                        rel="noopener">View certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>Red Hat</span>
+                        <span>Jun 2023</span>
+                </div>
+                    <h4>Red Hat Certified System Administrator (RHCSA)</h4>
+                    <a href="https://www.redhat.com/en/services/training-and-certification" target="_blank"
+                        rel="noopener">View certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>VMware</span>
+                        <span>Aug 2023</span>
+                </div>
+                    <h4>VMware Certified Professional (VCP)</h4>
+                    <a href="https://www.vmware.com/education-services/certification.html" target="_blank"
+                        rel="noopener">View certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>Palo Alto</span>
+                        <span>Mar 2024</span>
+                    </div>
+                    <h4>Palo Alto Networks Certification</h4>
+                    <a href="https://www.paloaltonetworks.com/services/education/certification" target="_blank"
+                        rel="noopener">View certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>Fortinet</span>
+                        <span>Nov 2023</span>
+                </div>
+                    <h4>Fortinet NSE Certification</h4>
+                    <a href="https://www.fortinet.com/support-and-training/training/certification" target="_blank"
+                        rel="noopener">View certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>Juniper</span>
+                        <span>Jul 2023</span>
+                    </div>
+                    <h4>Juniper Networks Certification Program</h4>
+                    <a href="https://www.juniper.net/us/en/training/certification/" target="_blank"
+                        rel="noopener">View certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>PMI</span>
+                        <span>Jan 2024</span>
+                </div>
+                    <h4>PMI: CAPM (Certified Associate in Project Management)</h4>
+                    <a href="https://www.pmi.org/certifications/certified-associate-capm" target="_blank"
+                        rel="noopener">View certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>PMI</span>
+                        <span>Sep 2023</span>
+                </div>
+                    <h4>PMI: PMP (Project Management Professional)</h4>
+                    <a href="https://www.pmi.org/certifications/project-management-pmp" target="_blank"
+                        rel="noopener">View certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>HubSpot</span>
+                        <span>May 2023</span>
+                </div>
+                    <h4>HubSpot Inbound Certification</h4>
+                    <a href="https://academy.hubspot.com/courses/inbound" target="_blank" rel="noopener">View
+                        certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>HubSpot</span>
+                        <span>Jul 2023</span>
+                </div>
+                    <h4>HubSpot Content Marketing</h4>
+                    <a href="https://academy.hubspot.com/courses/content-marketing" target="_blank"
+                        rel="noopener">View certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>LinkedIn</span>
+                        <span>Multiple dates</span>
+                </div>
+                    <h4>LinkedIn Learning Completion Certificates</h4>
+                    <a href="https://www.linkedin.com/learning/" target="_blank" rel="noopener">View certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>Coursera</span>
+                        <span>July 2025 </span>
+                </div>
+                    <h4>Coursera Professional Certificates (with MNC partners)</h4>
+                    <a href="https://www.coursera.org/professional-certificates" target="_blank" rel="noopener">View
+                        certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>edX</span>
+                        <span>Aug 2025</span>
+                </div>
+                    <h4>edX Professional Certificates</h4>
+                    <a href="https://www.edx.org/professional-certificate" target="_blank" rel="noopener">View
+                        certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>Accenture</span>
+                        <span>Dec 2023</span>
+                    </div>
+                    <h4>Accenture Skills & Certifications</h4>
+                    <a href="https://www.accenture.com" target="_blank" rel="noopener">View certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>Deloitte</span>
+                        <span>Apr 2023</span>
+                </div>
+                    <h4>Deloitte Learning & Certification</h4>
+                    <a href="https://www2.deloitte.com/global/en/pages/careers/articles/careers-why-join-deloitte.html"
+                        target="_blank" rel="noopener">View certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>PwC</span>
+                        <span>Jun 2023</span>
+                </div>
+                    <h4>PwC Digital & Certifications</h4>
+                    <a href="https://www.pwc.com/gx/en/services/people.html" target="_blank" rel="noopener">View
+                        certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>KPMG</span>
+                        <span>May 2023</span>
+                </div>
+                    <h4>KPMG Learning & Certifications</h4>
+                    <a href="https://home.kpmg/xx/en/home/services.html" target="_blank" rel="noopener">View
+                        certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>EY</span>
+                        <span>Feb 2024</span>
+                </div>
+                    <h4>EY Learning & Certifications</h4>
+                    <a href="https://www.ey.com/en_gl" target="_blank" rel="noopener">View certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>Capgemini</span>
+                        <span>Mar 2023</span>
+                    </div>
+                    <h4>Capgemini Certifications</h4>
+                    <a href="https://www.capgemini.com" target="_blank" rel="noopener">View certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>Infosys</span>
+                        <span>Sep 2023</span>
+                    </div>
+                    <h4>Infosys Certification Programs</h4>
+                    <a href="https://www.infosys.com" target="_blank" rel="noopener">View certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>Wipro</span>
+                        <span>Jan 2023</span>
+                </div>
+                    <h4>Wipro Learning & Certifications</h4>
+                    <a href="https://www.wipro.com" target="_blank" rel="noopener">View certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>TCS</span>
+                        <span>Nov 2023</span>
+                    </div>
+                    <h4>TCS Certification & Learning</h4>
+                    <a href="https://www.tcs.com" target="_blank" rel="noopener">View certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>Cognizant</span>
+                        <span>Jun 2023</span>
+                    </div>
+                    <h4>Cognizant Professional Certificates</h4>
+                    <a href="https://www.cognizant.com" target="_blank" rel="noopener">View certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>HCLTech</span>
+                        <span>Apr 2023</span>
+                    </div>
+                    <h4>HCLTech Learning</h4>
+                    <a href="https://www.hcltech.com" target="_blank" rel="noopener">View certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>Zoho</span>
+                        <span>Jul 2023</span>
+                </div>
+                    <h4>Zoho Certification & Academy</h4>
+                    <a href="https://www.zoho.com/academy/certification.html" target="_blank" rel="noopener">View
+                        certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>Atlassian</span>
+                        <span>Oct 2023</span>
+                </div>
+                    <h4>Atlassian University & Certifications</h4>
+                    <a href="https://www.atlassian.com/university/certification" target="_blank" rel="noopener">View
+                        certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>GitHub</span>
+                        <span>Mar 2023</span>
+                </div>
+                    <h4>GitHub Training & Certification</h4>
+                    <a href="https://training.github.com/" target="_blank" rel="noopener">View certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>Intel</span>
+                        <span>Aug 2023</span>
+                    </div>
+                    <h4>Intel Professional Certifications & Training</h4>
+                    <a href="https://www.intel.com/content/www/us/en/education/certification.html" target="_blank"
+                        rel="noopener">View certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>NVIDIA</span>
+                        <span>Jun 2024</span>
+                </div>
+                    <h4>NVIDIA Deep Learning Institute</h4>
+                    <a href="https://www.nvidia.com/en-us/deep-learning-ai/education/" target="_blank"
+                        rel="noopener">View certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>SAS</span>
+                        <span>Dec 2023</span>
+                    </div>
+                    <h4>SAS Certification</h4>
+                    <a href="https://www.sas.com/en_us/certification.html" target="_blank" rel="noopener">View
+                        certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>MongoDB</span>
+                        <span>Feb 2023</span>
+                </div>
+                    <h4>MongoDB University Certifications</h4>
+                    <a href="https://university.mongodb.com/" target="_blank" rel="noopener">View certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>Elastic</span>
+                        <span>Apr 2023</span>
+                </div>
+                    <h4>Elastic Training & Certification</h4>
+                    <a href="https://www.elastic.co/training/certification" target="_blank"
+                        rel="noopener">View certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>Tableau</span>
+                        <span>Jan 2024</span>
+                </div>
+                    <h4>Tableau Certified Associate</h4>
+                    <a href="https://www.tableau.com/support/certification" target="_blank" rel="noopener">View
+                        certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>Splunk</span>
+                        <span>Jul 2023</span>
+                </div>
+                    <h4>Splunk Enterprise Certified Admin</h4>
+                    <a href="https://www.splunk.com/en_us/training/certification.html" target="_blank"
+                        rel="noopener">View certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>Cisco</span>
+                        <span>May 2023</span>
+                </div>
+                    <h4>Cisco CyberOps Associate</h4>
+                    <a href="https://www.cisco.com/c/en/us/training-events/training-certifications/certifications/associate/cyberops-associate.html"
+                        target="_blank" rel="noopener">View certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>Red Hat</span>
+                        <span>Nov 2023</span>
+                </div>
+                    <h4>Red Hat Certified Engineer (RHCE)</h4>
+                    <a href="https://www.redhat.com/en/services/training-and-certification" target="_blank"
+                        rel="noopener">View certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>VMware</span>
+                        <span>Dec 2023</span>
+                </div>
+                    <h4>VMware vSphere Certifications</h4>
+                    <a href="https://www.vmware.com/education-services/certification.html" target="_blank"
+                        rel="noopener">View certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>Microsoft</span>
+                        <span>Aug 2023</span>
+                </div>
+                    <h4>Microsoft Azure Data Fundamentals</h4>
+                    <a href="https://learn.microsoft.com/en-us/certifications/" target="_blank" rel="noopener">View
+                        certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>Adobe</span>
+                        <span>Feb 2024</span>
+                </div>
+                    <h4>Adobe Certified Expert (ACE)</h4>
+                    <a href="https://learning.adobe.com/certification.html" target="_blank" rel="noopener">View
+                        certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>Oracle</span>
+                        <span>Sep 2023</span>
+                </div>
+                    <h4>Oracle Cloud Infrastructure Certifications</h4>
+                    <a href="https://education.oracle.com" target="_blank" rel="noopener">View certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>Google Cloud</span>
+                        <span>Jun 2024</span>
+                </div>
+                    <h4>Google Cloud Certifications</h4>
+                    <a href="https://cloud.google.com/certification" target="_blank" rel="noopener">View
+                        certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>Salesforce</span>
+                        <span>May 2024</span>
+                </div>
+                    <h4>Salesforce Marketing Cloud Certifications</h4>
+                    <a href="https://trailhead.salesforce.com" target="_blank" rel="noopener">View certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>Atlassian</span>
+                        <span>Oct 2022</span>
+                </div>
+                    <h4>Atlassian Certified Jira Administrator</h4>
+                    <a href="https://www.atlassian.com/university/certification" target="_blank" rel="noopener">View
+                        certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>MongoDB</span>
+                        <span>Jan 2023</span>
+                </div>
+                    <h4>MongoDB Certified DBA</h4>
+                    <a href="https://university.mongodb.com/" target="_blank" rel="noopener">View certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>Elastic</span>
+                        <span>Aug 2023</span>
+                </div>
+                    <h4>Elastic Certified Engineer</h4>
+                    <a href="https://www.elastic.co/training/certification" target="_blank"
+                        rel="noopener">View certificate<span class="link-underline"></span></a>
+                </article>
+
+                <article class="certificate-card">
+                    <div class="certificate-meta">
+                        <span>GitHub</span>
+                        <span>Apr 2023</span>
+                    </div>
+                    <h4>GitHub Certified: GitHub Actions</h4>
+                    <a href="https://training.github.com/" target="_blank" rel="noopener">View certificate<span class="link-underline"></span></a>
+                </article>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
